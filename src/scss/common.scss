@@ -1,0 +1,71 @@
+// Заголовки, общие БЄМ блоки и проче...
+.arrows {
+    display: flex;
+    gap: 30px;
+    @media (max-width: 768px) {
+        gap: 24px;
+    }
+}
+
+.arrow-prev {
+    flex: 0 0 40px;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: #e1e2f8;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 12px 15px;
+    cursor: pointer;
+    transition: all 0.3s ease 0s;
+    &:hover {
+        background-color: #e6514a;
+    }
+    img {
+        width: 10px;
+        height: 20px;
+        transform: rotate(-180deg);
+        @media (max-width: 768px) {
+            width: 8px;
+            height: 14px;
+        }
+    }
+    @media (max-width: 768px) {
+        flex: 0 0 32px;
+        width: 32px;
+        height: 32px;
+        padding: 9px 12px;
+    }
+}
+
+.arrow-next {
+    flex: 0 0 40px;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: #e1e2f8;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 12px 15px;
+    cursor: pointer;
+    transition: all 0.3s ease 0s;
+    &:hover {
+        background-color: #e6514a;
+    }
+    img {
+        width: 10px;
+        height: 20px;
+        @media (max-width: 768px) {
+            width: 8px;
+            height: 14px;
+        }
+    }
+    @media (max-width: 768px) {
+        width: 32px;
+        height: 32px;
+        flex: 0 0 32px;
+        padding: 9px 12px;
+    }
+}
